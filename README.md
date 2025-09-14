@@ -6,3 +6,11 @@ Minimal Learning Machine (MLM). The code accompanies the paper:
 
 > *Quantum Minimal Learning Machine: A Fidelity-Based Approach to Error Mitigation*  
 > C. Lindner, J. Hämäläinen, M. Raasakka (2025)
+
+## Requirements
+
+- Qiskit 1.3.0
+- Qiskit Aer 0.16.0
+- NumPy 2.2.0
+- SciPy 1.14.1
+- Matplotlib 3.10.1
