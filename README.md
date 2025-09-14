@@ -9,6 +9,8 @@ Minimal Learning Machine (MLM). The code accompanies the paper:
 
 ## Requirements
 
+The following packages were used at the time of writing:
+
 - Qiskit 1.3.0
 - Qiskit Aer 0.16.0
 - NumPy 2.2.0
